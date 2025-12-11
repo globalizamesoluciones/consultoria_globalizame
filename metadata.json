@@ -1,0 +1,7 @@
+{
+  "name": "SolutechIA Consultant",
+  "description": "An AI-powered consultancy agent that interviews users to generate automated optimization reports.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
